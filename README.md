@@ -27,4 +27,4 @@ If you use this script in your research, please cite the publication.
 }
 ```
 ## Acknowledgments
-BK wishes to thank Guillaume Tahar for the discussions they had a few years ago on the Kauffman-Saleur model, which were a source of inspiration for this work, and Emmanuel Wagner for pointing this model out many years ago. The authors thank Micah Chrisman, David Cimasoni, and Livio Ferretti for interesting conversations. MH was partially supported through the NSF-RTG grant \#DMS-2135960.
+BK wishes to thank Guillaume Tahar for the discussions they had a few years ago on the Kauffman-Saleur model, which were a source of inspiration for this work, and Emmanuel Wagner for pointing this model out many years ago. The authors thank Micah Chrisman, David Cimasoni, and Livio Ferretti for interesting conversations. MH was partially supported through the NSF-RTG grant \#DMS-2135960. The work of BMK was partially supported by the SNSF research program NCCR The Mathematics of Physics (SwissMAP), and the SNSF grant no. 200021-232258.
